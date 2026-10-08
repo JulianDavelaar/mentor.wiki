@@ -1,0 +1,11 @@
+
+[Queeny](https://github.com/Queeny2003/the-client-website/issues/14)
+
+[Sophie](https://github.com/SophieeDiepenmaat/the-client-website/issues/8)
+
+[Jarellsa](https://github.com/Jarellsa/the-client-website/issues/5)
+
+[Britt](https://github.com/BrittVegt/the-client-website/issues/6)
+
+[Britt](https://github.com/BrittVegt/the-client-website/issues/5) Voorbeeld template
+
