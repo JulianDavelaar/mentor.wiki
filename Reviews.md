@@ -10,3 +10,6 @@
 
 [Britt](https://github.com/BrittVegt/the-client-website/issues/5) Voorbeeld template
 
+**_Woensdag ochtend 9-12-26'_**
+
+[Joost](https://github.com/S2108887/ui-events/issues/12)
