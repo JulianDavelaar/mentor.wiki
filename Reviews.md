@@ -13,3 +13,7 @@
 **_Woensdag ochtend 9-12-26'_**
 
 [Joost](https://github.com/S2108887/ui-events/issues/12)
+
+**_Maandag ochtend 14-12-26'_**
+
+[Wesley](https://github.com/toonicwesley/fix-the-flow-interactive-website/issues/9)
