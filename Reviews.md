@@ -17,3 +17,5 @@
 **_Maandag ochtend 14-12-26'_**
 
 [Wesley](https://github.com/toonicwesley/fix-the-flow-interactive-website/issues/9)
+
+[Wesley](https://github.com/toonicwesley/fix-the-flow-interactive-website/issues/8)
