@@ -8,7 +8,7 @@
 
 [Britt](https://github.com/BrittVegt/the-client-website/issues/6)
 
-[Britt](https://github.com/BrittVegt/the-client-website/issues/5) Voorbeeld template
+[Britt - Voorbeeld template issue](https://github.com/BrittVegt/the-client-website/issues/5) 
 
 **_Woensdag ochtend 9-12-26'_**
 
@@ -18,4 +18,8 @@
 
 [Wesley - pediaconnect](https://github.com/toonicwesley/fix-the-flow-interactive-website/issues/9)
 
-[Wesley - User test](https://github.com/toonicwesley/fix-the-flow-interactive-website/issues/8)
+[Wesley - User test feedback](https://github.com/toonicwesley/fix-the-flow-interactive-website/issues/8)
+
+[Aliya - user test feedback](https://github.com/AliyaHarding/fix-the-flow-interactive-website/issues/23)
+
+[Lyanne - user test feedback](https://github.com/lyannebos/fix-the-flow-interactive-website/issues/19)
